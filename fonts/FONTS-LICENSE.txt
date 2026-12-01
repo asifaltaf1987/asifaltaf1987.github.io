@@ -1,0 +1,6 @@
+Fonts used on this site are self-hosted (no requests to Google servers):
+- Inter, by The Inter Project Authors
+- Sora, by The Sora Project Authors
+- JetBrains Mono, by JetBrains
+All three are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+Files come from the Fontsource npm packages (latin subset).

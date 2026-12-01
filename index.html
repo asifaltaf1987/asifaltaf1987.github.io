@@ -4,16 +4,38 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Asif Altaf — Systems Librarian and data/AI builder. Alma, Primo, SUSHI/COUNTER, plus Python, LangChain, and automated data pipelines.">
-<meta property="og:title" content="Asif Altaf — Systems Librarian & Data / AI Builder">
+<meta name="description" content="Asif Altaf, Systems Librarian at Hochschule Mittweida. Alma, Primo, EZproxy, SUSHI/COUNTER, library AI chatbots and automated data pipelines.">
+<meta name="theme-color" content="#0b1220">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<link rel="canonical" href="https://asifaltaf1987.github.io/">
+<meta property="og:title" content="Asif Altaf — Systems Librarian &amp; Data / AI Builder">
 <meta property="og:description" content="Sixteen years administering library systems across four countries, now building the data and AI layer on top of them.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='43' font-family='monospace' font-weight='700' font-size='26' fill='%2338bdf8' text-anchor='middle'%3EAA%3C/text%3E%3C/svg%3E">
+<meta property="og:url" content="https://asifaltaf1987.github.io/">
+<meta property="og:image" content="https://asifaltaf1987.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Asif Altaf, Systems Librarian and data/AI builder">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Asif Altaf — Systems Librarian &amp; Data / AI Builder">
+<meta name="twitter:description" content="Sixteen years administering library systems across four countries, now building the data and AI layer on top of them.">
+<meta name="twitter:image" content="https://asifaltaf1987.github.io/og-image.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Asif Altaf — Systems Librarian &amp; Data / AI Builder</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/sora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  @font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/inter-latin-400-normal.woff2") format("woff2");}
+  @font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/inter-latin-500-normal.woff2") format("woff2");}
+  @font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/inter-latin-600-normal.woff2") format("woff2");}
+  @font-face{font-family:"Sora";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/sora-latin-600-normal.woff2") format("woff2");}
+  @font-face{font-family:"Sora";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/sora-latin-700-normal.woff2") format("woff2");}
+  @font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2");}
+  @font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");}
+  @font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/jetbrains-mono-latin-600-normal.woff2") format("woff2");}
   :root{
     --bg:#0b1220;
     --bg-elev:#121b2e;
@@ -22,13 +44,12 @@
     --line-strong:rgba(255,255,255,0.18);
     --text:#e7ecf6;
     --text-soft:#9fb0cc;
-    --text-dim:#6f81a3;
-    --teal:#38bdf8;
-    --blue:#60a5fa;
+    --text-dim:#8a9bbd;
+    --teal:#2dd4bf;
+    --blue:#4c8dff;
     --amber:#f5a623;
     --pink:#f0609a;
-    --grad:linear-gradient(120deg,#7dd3fc,#38bdf8 50%,#60a5fa);
-    --wave:linear-gradient(90deg,#1e3a8a,#0ea5e9);
+    --grad:linear-gradient(120deg,var(--teal),var(--blue));
     --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:32px; --s7:48px; --s8:72px; --s9:104px;
     --max:1080px;
     --radius:12px;
@@ -42,8 +63,8 @@
   body{
     margin:0;
     background:
-      radial-gradient(720px 420px at 12% -8%, rgba(56,189,248,0.16), transparent 60%),
-      radial-gradient(680px 420px at 92% 8%, rgba(30,58,138,0.14), transparent 60%),
+      radial-gradient(720px 420px at 12% -8%, rgba(45,212,191,0.16), transparent 60%),
+      radial-gradient(680px 420px at 92% 8%, rgba(76,141,255,0.14), transparent 60%),
       var(--bg);
     color:var(--text);
     font-family:"Inter",system-ui,sans-serif;
@@ -52,10 +73,10 @@
     -webkit-font-smoothing:antialiased;
   }
   a{color:var(--teal);}
-  ::selection{background:rgba(56,189,248,0.35); color:#fff;}
+  ::selection{background:rgba(45,212,191,0.35); color:#fff;}
   .skip-link{
     position:absolute; left:-999px; top:auto;
-    background:var(--teal); color:#04121f; padding:10px 16px; border-radius:8px; z-index:100;
+    background:var(--teal); color:#05201c; padding:10px 16px; border-radius:8px; z-index:100;
     font-weight:600; text-decoration:none;
   }
   .skip-link:focus{left:16px; top:16px;}
@@ -95,18 +116,18 @@
   }
 
   /* Hero */
-  .hero{padding-top:var(--s9); padding-bottom:var(--s7);}
+  .hero{padding:var(--s9) 0 var(--s7);}
   .eyebrow{
     display:inline-flex; align-items:center; gap:8px;
     font-family:"JetBrains Mono",monospace; font-size:0.82rem; color:var(--teal);
-    background:rgba(56,189,248,0.08); border:1px solid rgba(56,189,248,0.3);
+    background:rgba(45,212,191,0.08); border:1px solid rgba(45,212,191,0.3);
     padding:6px 12px; border-radius:999px;
   }
-  .eyebrow .pulse{width:7px; height:7px; border-radius:50%; background:var(--teal); box-shadow:0 0 0 0 rgba(56,189,248,0.6); animation:pulse 2s infinite;}
+  .eyebrow .pulse{width:7px; height:7px; border-radius:50%; background:var(--teal); box-shadow:0 0 0 0 rgba(45,212,191,0.6); animation:pulse 2s infinite;}
   @keyframes pulse{
-    0%{box-shadow:0 0 0 0 rgba(56,189,248,0.55);}
-    70%{box-shadow:0 0 0 9px rgba(56,189,248,0);}
-    100%{box-shadow:0 0 0 0 rgba(56,189,248,0);}
+    0%{box-shadow:0 0 0 0 rgba(45,212,191,0.55);}
+    70%{box-shadow:0 0 0 9px rgba(45,212,191,0);}
+    100%{box-shadow:0 0 0 0 rgba(45,212,191,0);}
   }
   .hero h1{
     margin-top:var(--s5);
@@ -132,8 +153,8 @@
     padding:12px 20px; border-radius:9px; text-decoration:none;
     font-size:0.94rem; font-weight:600; transition:transform .18s ease, box-shadow .18s ease;
   }
-  .btn-primary{background:linear-gradient(120deg,#2563eb,#1e3a8a); color:#ffffff; border:1px solid rgba(56,189,248,0.45);}
-  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 10px 24px -10px rgba(56,189,248,0.55);}
+  .btn-primary{background:var(--grad); color:#04241f;}
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 10px 24px -10px rgba(45,212,191,0.55);}
   .btn-ghost{border:1px solid var(--line-strong); color:var(--text);}
   .btn-ghost:hover{border-color:var(--teal); color:var(--teal); transform:translateY(-2px);}
 
@@ -207,7 +228,7 @@
 
   /* Timeline */
   .timeline{position:relative; padding-left:28px;}
-  .timeline::before{content:""; position:absolute; left:7px; top:6px; bottom:6px; width:2px; background:linear-gradient(#38bdf8,#1e3a8a,var(--amber));}
+  .timeline::before{content:""; position:absolute; left:7px; top:6px; bottom:6px; width:2px; background:linear-gradient(var(--teal),var(--blue),var(--amber));}
   .tl-row{position:relative; padding-bottom:var(--s6);}
   .tl-row:last-child{padding-bottom:0;}
   .tl-row .tl-dot{position:absolute; left:-28px; top:4px; width:16px; height:16px; border-radius:50%; background:var(--bg); border:2px solid var(--accent);}
@@ -237,7 +258,7 @@
   .stack-row{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:var(--s4);}
   .stack-row span{
     font-family:"JetBrains Mono",monospace; font-size:0.78rem; color:var(--blue);
-    background:rgba(59,130,246,0.12); border:1px solid rgba(59,130,246,0.35);
+    background:rgba(76,141,255,0.1); border:1px solid rgba(76,141,255,0.3);
     padding:4px 10px; border-radius:6px;
   }
   .tab-panel a.link{
@@ -282,7 +303,7 @@
   .pub-note{margin-top:var(--s5); font-size:0.94rem; color:var(--text-soft);}
 
   /* Quote */
-  .quote-band{padding-top:var(--s8); padding-bottom:var(--s8); text-align:center;}
+  .quote-band{padding:var(--s8) 0; text-align:center;}
   .quote-band p{
     font-family:"Sora",serif; font-weight:600; font-size:clamp(1.3rem,2.8vw,1.9rem);
     max-width:28ch; margin:0 auto; line-height:1.35;
@@ -303,6 +324,8 @@
   .contact-card:hover{border-color:var(--teal); transform:translateY(-2px); color:var(--teal);}
   .contact-card svg{width:17px; height:17px; flex-shrink:0;}
   .fine{margin-top:var(--s6); font-size:0.82rem; color:var(--text-dim);}
+  .fine a{color:var(--text-soft); text-underline-offset:3px;}
+  .fine a:hover{color:var(--teal);}
 
   .back-top{
     position:fixed; right:20px; bottom:20px; z-index:30;
@@ -322,28 +345,24 @@
     .project-shell{grid-template-columns:1fr;}
     .tab-list{flex-direction:row; overflow-x:auto; gap:8px;}
     .tab-btn{white-space:nowrap;}
+    .project-shell>*{min-width:0;}
   }
   @media (max-width:640px){
+    .flat-list .row .meta{white-space:normal;}
     .stat-row{grid-template-columns:1fr 1fr;}
     .contact-grid{grid-template-columns:1fr;}
     .pub{grid-template-columns:40px 1fr;}
   }
-  @media (max-width:560px){
-    .menu-toggle{display:inline-block;}
+  nav.links a{display:inline-flex; align-items:center; min-height:44px;}
+  @media (max-width:760px){
+    .menu-toggle{display:inline-block; min-height:44px;}
     nav.links{
       display:none; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:0;
       background:rgba(11,18,32,0.98); border-bottom:1px solid var(--line); padding:8px clamp(20px,4vw,32px) 16px;
     }
     nav.links.open{display:flex;}
-    nav.links a{padding:12px 0; border-bottom:1px solid var(--line);}
+    nav.links a{padding:14px 0; border-bottom:1px solid var(--line);}
   }
-
-  /* README-style wave bands */
-  .wave-band{display:block; width:100%; height:90px; line-height:0;}
-  .wave-band svg{width:100%; height:100%; display:block;}
-  .wave-top{margin-bottom:-40px;}
-  .wave-foot{margin-bottom:-1px;}
-  @media (max-width:560px){ .wave-band{height:56px;} }
 </style>
 </head>
 <body>
@@ -364,7 +383,6 @@
 </header>
 
 <main id="main">
-  <div class="wave-band wave-top"><svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wTop" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs><path d="M0 0H1440V70C1200 110 960 40 720 60S240 110 0 70Z" fill="url(#wTop)" opacity=".9"/><path d="M0 0H1440V40C1180 80 900 20 640 45S200 85 0 50Z" fill="url(#wTop)" opacity=".55"/></svg></div>
   <div class="wrap hero" id="top">
     <span class="eyebrow"><span class="pulse"></span>Open to explore and contribute in data &amp; AI projects·</span>
     <h1>I turn library systems<br>into <span class="grad">data systems.</span></h1>
@@ -394,7 +412,7 @@
   <section id="systems">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="kicker">In production</span>
+        <span class="kicker">Library systems</span>
         <h2 class="section-title">Live systems</h2>
         <p class="section-sub">Systems I've built or currently administer, in front of real students, faculty, and researchers today.</p>
       </div>
@@ -403,55 +421,55 @@
           <span class="badge"><span class="pulse"></span>Live · AI</span>
           <h3>LAIRA</h3>
           <p>Library AI Research Assistant for RCSI Bahrain — built end to end, deployed to production.</p>
-          <a class="visit" href="https://laira.rcsi-mub.com/" target="_blank" rel="noopener">laira.rcsi-mub.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+          <a class="visit" href="https://laira.rcsi-mub.com/" target="_blank" rel="noopener">laira.rcsi-mub.com <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
         </div>
         <div class="live-card reveal" style="--accent:var(--blue)">
           <span class="badge"><span class="pulse"></span>Live · Discovery</span>
           <h3>HS Mittweida Primo NDE</h3>
           <p>Discovery layer I currently configure and maintain at Hochschule Mittweida.</p>
-          <a class="visit" href="https://hs-mittweida.primo.exlibrisgroup.com/nde/home?vid=49MIT_INST:MIT_VU1_NDE&lang=de&sortby=rank" target="_blank" rel="noopener">hs-mittweida.primo.exlibrisgroup.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+          <a class="visit" href="https://hs-mittweida.primo.exlibrisgroup.com/nde/home?vid=49MIT_INST:MIT_VU1_NDE&lang=de&sortby=rank" target="_blank" rel="noopener">hs-mittweida.primo.exlibrisgroup.com <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
         </div>
         <div class="live-card reveal" style="--accent:var(--amber)">
           <span class="badge">Built · Discovery</span>
           <h3>RCSI Bahrain Primo NDE</h3>
           <p>Led the migration to Primo New Discovery Experience during my time at RCSI Bahrain.</p>
-          <a class="visit" href="https://rcsibahrain.primo.exlibrisgroup.com/nde/home?vid=973RCSIB_INST:NDE&lang=en" target="_blank" rel="noopener">rcsibahrain.primo.exlibrisgroup.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+          <a class="visit" href="https://rcsibahrain.primo.exlibrisgroup.com/nde/home?vid=973RCSIB_INST:NDE&lang=en" target="_blank" rel="noopener">rcsibahrain.primo.exlibrisgroup.com <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
         </div>
         <div class="live-card reveal" style="--accent:var(--pink)">
           <span class="badge">Built · LibGuides</span>
           <h3>RCSI Bahrain LibGuides</h3>
           <p>Springshare LibApps suite (LibGuides, LibAnswers, LibCal) I managed and restructured.</p>
-          <a class="visit" href="https://library.rcsi-mub.com/libguides" target="_blank" rel="noopener">library.rcsi-mub.com/libguides <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+          <a class="visit" href="https://library.rcsi-mub.com/libguides" target="_blank" rel="noopener">library.rcsi-mub.com/libguides <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
         </div>
         <div class="live-card reveal" style="--accent:var(--teal)">
           <span class="badge">Built · Infrastructure</span>
           <h3>EZproxy access server</h3>
           <p>Self-hosted EZproxy for off-campus access to e-resources, set up in-house without external support or training. 11+ years of EZproxy administration at KFUPM and RCSI Bahrain.</p>
-          <a class="visit" href="#projects" data-panel-link="5">Project details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+          <a class="visit" href="#projects" data-panel-link="5">Project details <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
         </div>
         <div class="live-card reveal" style="--accent:var(--amber)">
           <span class="badge">In development</span>
           <h3>Study room booking app</h3>
-          <p>Web app for booking study rooms, Library of Things items and librarian appointments, with check-in on entrance tablets. Built on Alma booking and APIs, hosted on the university's own servers.</p>
-          <a class="visit" href="#projects" data-panel-link="4">Project details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+          <p>Web app for booking study rooms, Library of Things items and librarian appointments, with tablet check-in. Extending to university-wide rooms, syncing with Alma through webhooks, and moving to university servers.</p>
+          <a class="visit" href="#projects" data-panel-link="4">Project details <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
         </div>
         <div class="live-card reveal" style="--accent:var(--pink)">
           <span class="badge">Pilot · AI</span>
           <h3>HSB Chatbot</h3>
-          <p>AI assistant for Hochschulbibliothek Mittweida. Answers questions about the library and the university.</p>
-          <a class="visit" href="#projects" data-panel-link="6">Project details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+          <p>AI assistant for Hochschulbibliothek Mittweida, modelled on LAIRA and extended. Answers questions about the library and the university, with opening hours read live from the library website. A test copy now runs on a university server.</p>
+          <a class="visit" href="#projects" data-panel-link="6">Project details <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
         </div>
         <div class="live-card reveal" style="--accent:var(--teal)">
           <span class="badge">In progress</span>
           <h3>Bibliothek der Dinge</h3>
-          <p>Library of Things lending collection, rebuilt in Alma and shown in Primo NDE. Tested in the Alma Sandbox, rollout to Production next.</p>
-          <a class="visit" href="#projects" data-panel-link="7">Project details <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+          <p>Library of Things lending collection, rebuilt in Alma from scratch and now configured in Production. Staff workflow and a Primo menu entry are in preparation.</p>
+          <a class="visit" href="#projects" data-panel-link="7">Project details <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="skills">
+<section id="skills">
     <div class="wrap">
       <div class="section-head reveal">
         <span class="kicker">Where the two sides meet</span>
@@ -487,7 +505,7 @@
           <span class="tl-dot"></span>
           <span class="tl-years">2026 — present</span>
           <h3>Hochschule Mittweida-University of Applied Sciences, Germany</h3>
-          <p>Systems Librarian — Alma, Primo NDE, Analytics, EU AI Act compliance review. Building a library AI chatbot, a room booking app and a Library of Things.</p>
+          <p>Systems Librarian — Alma, Primo NDE, Analytics, EU AI Act compliance review. Building a library AI chatbot, a room booking app and a Library of Things,.</p>
         </div>
         <div class="tl-row" style="--accent:var(--blue)">
           <span class="tl-dot"></span>
@@ -533,13 +551,13 @@
             <h3>LAIRA — Library AI Research Assistant</h3>
             <p>A retrieval-augmented chatbot for RCSI Bahrain Library, integrated with Primo, Springshare LibApps (LibGuides, LibAnswers, LibCal), and the institutional repository. Includes an admin logging panel, user feedback collection, and analytics.</p>
             <div class="stack-row"><span>Python</span><span>LangChain</span><span>ChromaDB</span><span>Streamlit</span><span>GPT-4o-mini</span></div>
-            <a class="link" href="https://laira.rcsi-mub.com/" target="_blank" rel="noopener">Visit laira.rcsi-mub.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+            <a class="link" href="https://laira.rcsi-mub.com/" target="_blank" rel="noopener">Visit laira.rcsi-mub.com <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
           </div>
           <div class="tab-panel" id="panel-2" role="tabpanel">
             <h3>HSM Research Dashboard</h3>
             <p>A self-updating publications dashboard for Hochschule Mittweida built on the OpenAlex API, with an automated pipeline and interactive, filterable charts by topic and year.</p>
             <div class="stack-row"><span>OpenAlex API</span><span>GitLab CI</span><span>Cloudflare Workers</span></div>
-            <a class="link" href="https://asifaltaf1987.github.io/hsm-research-dashboard/" target="_blank" rel="noopener">Visit dashboard <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
+            <a class="link" href="https://hsm-research-dashboard.hochschulbibliothek.workers.dev/" target="_blank" rel="noopener">Visit dashboard <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg></a>
           </div>
           <div class="tab-panel" id="panel-3" role="tabpanel">
             <h3>Alma Analytics usage-trend visualizations</h3>
@@ -548,8 +566,8 @@
           </div>
           <div class="tab-panel" id="panel-4" role="tabpanel">
             <h3>Study room booking app</h3>
-            <p>A web app in development for booking study rooms, Library of Things items and librarian appointments, with check-in on tablets at the entrance. It uses Alma's booking functionality, extends it through the Alma APIs, and runs on a university-hosted server.</p>
-            <div class="stack-row"><span>Next.js</span><span>Supabase (self-hosted)</span><span>Alma APIs</span></div>
+            <p>A web app in development for booking study rooms, Library of Things items and librarian appointments, with check-in on tablets at the entrance. It is being extended to rooms across the university, and loans and returns sync with Alma through webhooks. It is moving to university-hosted servers.</p>
+            <div class="stack-row"><span>Next.js</span><span>Supabase (self-hosted)</span><span>Alma APIs</span><span>Alma webhooks</span></div>
           </div>
           <div class="tab-panel" id="panel-5" role="tabpanel">
             <h3>EZproxy access server</h3>
@@ -558,12 +576,12 @@
           </div>
           <div class="tab-panel" id="panel-6" role="tabpanel">
             <h3>HSB Chatbot</h3>
-            <p>An AI assistant for Hochschulbibliothek Mittweida, modelled on LAIRA and extended. It answers questions about the library and general university information, and is currently in a pilot stage with usage analytics.</p>
+            <p>An AI assistant for Hochschulbibliothek Mittweida, modelled on LAIRA and extended. It answers questions about the library and general university information, reads opening hours live from the library website, and is in a pilot stage with usage analytics. A test copy runs on a university server.</p>
             <div class="stack-row"><span>OpenAI API</span><span>Vercel</span><span>Umami Analytics</span></div>
           </div>
           <div class="tab-panel" id="panel-7" role="tabpanel">
             <h3>Bibliothek der Dinge (Library of Things)</h3>
-            <p>A lending collection of equipment such as headsets, webcams, microphones and chargers. Rebuilt in Alma with its own location, item types and three loan policies (short, medium, long), and shown in Primo NDE. Tested in the Alma Sandbox before rollout to Production.</p>
+            <p>A lending collection of equipment such as headsets, webcams, microphones and chargers. Rebuilt in Alma with its own location, material type and loan policies, tested in the Sandbox and now configured in Production, with photos added through Specto. A staff workflow and a Primo menu entry are in preparation.</p>
             <div class="stack-row"><span>Alma</span><span>Primo NDE</span><span>Loan policies</span></div>
           </div>
         </div>
@@ -614,24 +632,23 @@
   </section>
 </main>
 
-<div class="wave-band wave-foot"><svg viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wFoot" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#1e3a8a"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs><path d="M0 120H1440V50C1200 10 960 80 720 60S240 10 0 50Z" fill="url(#wFoot)" opacity=".9"/><path d="M0 120H1440V80C1180 40 900 100 640 75S200 35 0 70Z" fill="url(#wFoot)" opacity=".55"/></svg></div>
 <footer id="contact">
   <div class="wrap reveal">
     <span class="kicker">Let's talk</span>
     <h2>Open to conversations about data, AI, and library systems.</h2>
     <p class="sub">Based in Mittweida, Saxony — happy to talk remote-friendly roles and collaborations too.</p>
     <div class="contact-grid">
-      <a class="contact-card" href="mailto:asifaltaf1987@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>Email</a>
-      <a class="contact-card" href="https://linkedin.com/in/asifaltaf87" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 0 1 4 0v3M12 13v3"/></svg>LinkedIn</a>
-      <a class="contact-card" href="https://github.com/asifaltaf1987" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
-      <a class="contact-card" href="https://scholar.google.com/citations?user=7ADbosAAAAAJ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3L2 9l10 6 8-4.8V17M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg>Scholar</a>
+      <a class="contact-card" href="mailto:asifaltaf1987@gmail.com"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>Email</a>
+      <a class="contact-card" href="https://linkedin.com/in/asifaltaf87" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 0 1 4 0v3M12 13v3"/></svg>LinkedIn</a>
+      <a class="contact-card" href="https://github.com/asifaltaf1987" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
+      <a class="contact-card" href="https://scholar.google.com/citations?user=7ADbosAAAAAJ" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3L2 9l10 6 8-4.8V17M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg>Scholar</a>
     </div>
-    <p class="fine">© 2026 Asif Altaf · Mittweida, Saxony, Germany</p>
+    <p class="fine">© 2026 Asif Altaf · Mittweida, Saxony, Germany · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p>
   </div>
 </footer>
 
 <button class="back-top" id="backTop" aria-label="Back to top">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
 </button>
 
 <script>
